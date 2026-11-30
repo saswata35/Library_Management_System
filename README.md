@@ -293,7 +293,7 @@ JOIN borrowings bw ON m.member_id = bw.member_id
 JOIN books b ON bw.book_id = b.book_id
 WHERE m.member_id = 1;
 ```
-<img src="Optimization.png" alt="Query Optimization" width="800" />
+<img src="Optimization.png" alt="Query Optimization" width="1000" />
 
 ---
 
